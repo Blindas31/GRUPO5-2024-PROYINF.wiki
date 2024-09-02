@@ -14,4 +14,4 @@ Los actores principales del entorno:
 Gráficamente las relaciones quedarían de la forma:
 ![diagrama de contexto](https://github.com/user-attachments/assets/7c6cc278-519e-4ae9-91a7-4e23ae9a2310)
 * ### Modelo de dominio
-
+![Modelo de dominio](https://github.com/user-attachments/assets/82e983bf-c9a6-4c83-9dc0-8acc5370b9a5)
