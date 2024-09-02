@@ -4,6 +4,11 @@ El objetivo es automatizar la generación de un boletín con el fin de reducir t
 Como grupo establecimos como éxito el cumplir con esa disminución de tiempo teniendo como referencia el tiempo actual de generación del mismo (Cerca de 3 meses). También se estableció el cumplimiento de cierto estándar de calidad en la solución, garantizando así que la misma sea fiable. Se asume que la automatización de este proceso significara una reducción de costos en la organización.
 
 * ### Actores relevantes y diagrama de contexto
-En los actores relevantes se encontraron: Cliente, 
+Los actores principales del entorno:
+1. Pagina Web: interacción por parte del usuario.
+2. Sistema: Manejo de la información por detrás, encargado de llevar a cabo la tarea y comunicar todas las partes.
+3. Banco de fuentes: Almacena todas las fuentes de interés a las cuales se puede consultar información.
+4. IA de selección de fuentes: Recibe todas las fuentes y filtra según los requerimientos dados. Selecciona cierta cantidad de fuentes que posteriormente se agregaran al boletín.
+5. IA de generación del archivo: Recibe las fuentes seleccionadas por la otra IA y los requerimientos del usuario. A partir de esto genera el boletín según el formato estándar. 
 
 * ### Modelo de dominio
