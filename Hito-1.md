@@ -10,6 +10,6 @@ Los actores principales del entorno:
 3. Banco de fuentes: Almacena todas las fuentes de interés a las cuales se puede consultar información.
 4. IA de selección de fuentes: Recibe todas las fuentes y filtra según los requerimientos dados. Selecciona cierta cantidad de fuentes que posteriormente se agregaran al boletín.
 5. IA de generación del archivo: Recibe las fuentes seleccionadas por la otra IA y los requerimientos del usuario. A partir de esto genera el boletín según el formato estándar. 
-
-* ### Modelo de dominio
 ![diagrama de contexto](https://github.com/user-attachments/assets/7c6cc278-519e-4ae9-91a7-4e23ae9a2310)
+* ### Modelo de dominio
+
