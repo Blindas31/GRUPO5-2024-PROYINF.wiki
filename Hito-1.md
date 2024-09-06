@@ -5,7 +5,7 @@ Como grupo establecimos como éxito el cumplir con esa disminución de tiempo te
 
 * ### Actores relevantes y diagrama de contexto
 Los actores principales del entorno:
-1. Pagina Web: interacción por parte del usuario.
+1. FIA: interacción por parte de un usuario de la FIA, requiriere la creación de un boletín en particular.
 2. Sistema: Manejo de la información por detrás, encargado de llevar a cabo la tarea y comunicar todas las partes.
 3. Banco de fuentes: Almacena todas las fuentes de interés a las cuales se puede consultar información.
 4. IA de selección de fuentes: Recibe todas las fuentes y filtra según los requerimientos dados. Selecciona cierta cantidad de fuentes que posteriormente se agregaran al boletín.
