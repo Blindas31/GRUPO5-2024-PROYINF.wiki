@@ -12,7 +12,8 @@ Los actores principales del entorno:
 5. IA de generación del archivo: Recibe las fuentes seleccionadas por la otra IA y los requerimientos del usuario. A partir de esto genera el boletín según el formato estándar. 
 
 Gráficamente las relaciones quedarían de la forma:
-![diagrama de contexto_nuevo](https://github.com/user-attachments/assets/f27be8c2-88b7-4722-8982-55694eb1e509)
+
+![diagrama de contexto_nuevo](https://github.com/user-attachments/assets/9bc05755-225d-4205-aee5-8bd42106d94d)
 
 * ### Modelo de dominio
 ![Modelo de dominio](https://github.com/user-attachments/assets/82e983bf-c9a6-4c83-9dc0-8acc5370b9a5)
