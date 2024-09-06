@@ -19,4 +19,5 @@ Gráficamente las relaciones quedarían de la forma:
 ![diagrama de contexto_nuevo](https://github.com/user-attachments/assets/9bc05755-225d-4205-aee5-8bd42106d94d)
 
 * ### Modelo de dominio
-![Modelo de dominio](https://github.com/user-attachments/assets/82e983bf-c9a6-4c83-9dc0-8acc5370b9a5)
+
+![modelo de dominio_nuevo](https://github.com/user-attachments/assets/c59eb9e2-c505-48f5-be90-65461fc3e50d)
