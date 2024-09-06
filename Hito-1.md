@@ -20,4 +20,4 @@ Gráficamente las relaciones quedarían de la forma:
 
 * ### Modelo de dominio
 
-![modelo de dominio_nuevo](https://github.com/user-attachments/assets/c59eb9e2-c505-48f5-be90-65461fc3e50d)
+![modelo de dominio_nuevo](https://github.com/user-attachments/assets/f7c7520b-e934-4975-af78-624fb660a169)
