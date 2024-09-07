@@ -21,3 +21,7 @@ Gráficamente las relaciones quedarían de la forma:
 * ### Modelo de dominio
 
 ![modelo de dominio_nuevo](https://github.com/user-attachments/assets/f7c7520b-e934-4975-af78-624fb660a169)
+
+* ### Evidencia proyecto base
+
+Por ahora, solamente se planificó el repositorio como evidencia del la planificación del proyecto.
