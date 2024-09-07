@@ -24,4 +24,4 @@ Gráficamente las relaciones quedarían de la forma:
 
 * ### Evidencia proyecto base
 
-Por ahora, solamente se planificó el repositorio como evidencia del la planificación del proyecto.
+Por ahora, solamente se planificó el repositorio como evidencia de la planificación del proyecto.
