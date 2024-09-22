@@ -1,4 +1,4 @@
-* ### Hito 2:
+* ### Segunda entrega:
 1. 
 2. 
 3. 
