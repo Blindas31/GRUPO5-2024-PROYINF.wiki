@@ -3,3 +3,4 @@
 2. Las secciones se dividen en paginas de cada hito con el fin de mantener el orden. 
 3. Se cambia el tipo de archivo de los diagramas para evitar problemas de visualización.
 4. Se agregó la sección de evidencia, en la WIKI, con el fin de comunicar imprevistos durante el desarrollo. 
+5. Se agregó la sección de Modificaciones post hito, en la WIKI, con el fin de comunicar las mejoras implementadas a lo largo de los hitos. 
