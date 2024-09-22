@@ -1,5 +1,5 @@
 Se separan las historias de usuario según la entrega (Hito) en que se realizaron, a su vez se hace el vinculo para acceder a estas de forma directa.
 * ### Segunda entrega:
-1. 
+1. [Paso de requerimientos.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658)
 2. 
 3. 
