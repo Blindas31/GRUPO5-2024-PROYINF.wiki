@@ -10,7 +10,7 @@ Los elementos trabajados son los siguientes:
 1. Historias de usuario. 
 2. Diagramas de secuencia. 
 * ### Otros:
-1. [Correcciones por hito]()
-2. [Diagrama de contexto.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/1.2-Actores-relevantes-y-diagrama-de-contexto)
+1. [Correcciones por hito.]()
+2. [Evidencia proyecto.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/1.2-Actores-relevantes-y-diagrama-de-contexto)
 Filtre por el hito correspondiente que desea revisar. Los cuales se encuentran a la derecha de este mensaje.
  
