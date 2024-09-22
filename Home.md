@@ -2,8 +2,8 @@
 
 Los elementos trabajados son los siguientes:
 * [Objetivos y criterios de éxito.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Hito-1#objetivos-y-criterios-de-%C3%A9xito)
-* Diagrama de contexto.
-* Modelo de dominio. 
+* [Diagrama de contexto.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Hito-1#actores-relevantes-y-diagrama-de-contexto)
+* [Modelo de dominio.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Hito-1#modelo-de-dominio) 
 * Historias de usuario. 
 * Diagramas de secuencia. 
 
