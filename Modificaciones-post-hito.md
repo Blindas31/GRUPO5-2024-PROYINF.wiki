@@ -1,2 +1,5 @@
 * ### Correcciones Hito 1:
-1. 
+1. Se modifica el home de la WIKI con el fin de hacer mas fluida la navegación por la misma. 
+2. Las secciones se dividen en paginas de cada hito con el fin de mantener el orden. 
+3. Se cambia el tipo de archivo de los diagramas para evitar problemas de visualización.
+4. Se agregó la sección de evidencia, en la WIKI, con el fin de comunicar imprevistos durante el desarrollo. 
