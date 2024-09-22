@@ -1,2 +1,4 @@
-Diagramas asociados a HU:
--
+* ### Segunda entrega:
+1. 
+2.
+3.  
