@@ -1,5 +1,5 @@
 Se separan las historias de usuario según la entrega (Hito) en que se realizaron, a su vez se hace el vinculo para acceder a estas de forma directa.
 * ### Segunda entrega:
 1. [Paso de requerimientos.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658)
-2. [Inicio de sesión.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364)
-3. 
+2. [Inicio de sesión usuario FIA.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364)
+3. [Acceso usuario externo.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/3#issue-2541333106)
