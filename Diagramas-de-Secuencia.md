@@ -12,6 +12,8 @@ A modo de aclaración, se considerara un controlador de requerimientos con el fi
 
 ![Diagrama secuencia - HU 2](https://github.com/user-attachments/assets/da59e3af-5a38-4f20-811c-70f0ce74ba7d)
 
+Siendo la componente de gestión de usuario la encargada de interactuar con la base de datos de usuario de la FIA. De esta forma se aprovechan de usar las mismas credenciales de inicio de sesión que en su sistema interno. Este mediante métodos será capaz de determinar si los datos ingresados corresponden a los de algún usuario de la organización misma. 
+
 3. [Acceso usuario externo.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/3#issue-2541333106)
 
 ->INSERTAR FOTO<-
