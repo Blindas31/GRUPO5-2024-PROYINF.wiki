@@ -17,3 +17,5 @@ Siendo la componente de gestión de usuario la encargada de interactuar con la b
 3. [Acceso usuario externo.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/3#issue-2541333106)
 
 ![Diagrama secuencia - HU 3](https://github.com/user-attachments/assets/d3e68635-7880-4975-8300-18cf00cac294)
+
+Se agrega la componente de gestión de contenido para así aplicar filtros e interactuar con la base de datos que contiene los boletines disponibles para el publico general. Esta permite hacer de intermediario y no incluir las operaciones directamente en la interfaz, al externalizarla solo se obtienen datos desde la interfaz (en este caso los filtros para realizar la búsqueda de boletines).
