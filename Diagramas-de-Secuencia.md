@@ -10,7 +10,7 @@ A modo de aclaración, se considerara un controlador de requerimientos con el fi
 
 2. [Inicio de sesión usuario FIA.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364)
 
-->INSERTAR FOTO<-
+![Diagrama secuencia - HU 2](https://github.com/user-attachments/assets/a6725164-10c3-4a11-982b-36442f581a15)
 
 3. [Acceso usuario externo.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/3#issue-2541333106)
 
