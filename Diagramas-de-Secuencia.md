@@ -16,4 +16,4 @@ Siendo la componente de gestión de usuario la encargada de interactuar con la b
 
 3. [Acceso usuario externo.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/3#issue-2541333106)
 
-->INSERTAR FOTO<-
+![Diagrama secuencia - HU 3](https://github.com/user-attachments/assets/d3e68635-7880-4975-8300-18cf00cac294)
