@@ -4,7 +4,7 @@ Se separan los diagramas según la entrega (Hito) en que se realizaron, a su vez
 * ### Segunda entrega:
 1. [Paso de requerimientos.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658)
 
-![Diagrama secuencia HU1](https://github.com/user-attachments/assets/2af50ce4-337f-4b28-8e24-e103895d8393)
+![Diagrama secuencia - HU 1](https://github.com/user-attachments/assets/15d5d354-3ae3-4f45-bbab-d4d85cd7f7c4)
 
 A modo de aclaración, se considerara un controlador de requerimientos con el fin de evitar problemas con los inputs. Verificando así los mismos, velando por que solo se registre información correcta en la base de datos(Información para futuros boletines). A futuro no se descarta que el controlador funcione como herramienta para formatear igualmente los inputs correctos.
 
