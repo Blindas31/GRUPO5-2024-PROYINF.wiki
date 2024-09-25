@@ -4,7 +4,7 @@ Se separan los diagramas según la entrega (Hito) en que se realizaron, a su vez
 * ### Segunda entrega:
 1. [Paso de requerimientos.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658)
 
-![Diagrama secuencia HU1](https://github.com/user-attachments/assets/8a935cbe-337e-4949-abe0-f137756ab045)
+![Diagrama secuencia HU1](https://github.com/user-attachments/assets/2af50ce4-337f-4b28-8e24-e103895d8393)
 
 2. [Inicio de sesión usuario FIA.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364)
 
