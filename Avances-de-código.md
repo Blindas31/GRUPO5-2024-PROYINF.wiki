@@ -3,3 +3,7 @@ Se separan los avances según la entrega (Hito) en que se realizaron, a su vez s
 * ### [Segunda entrega](https://github.com/Blindas31/GRUPO5-2024-PROYINF/tree/eea39e178cf00eeaf9b1fb1b724eb3394a820f75/main_H2)
 
 En esta entrega se busco avanzar con la [HU](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364) que hace referencia al inicio de sesión/registro por parte de los usuarios de la FIA. Durante esta entrega se implemento dicha HU en HTML y PHP, por lo que se hace necesario el levantamiento de la misma a través de un panel tipo XAMPP. Por ahora se empleo únicamente el registro, pero a futuro se espera unificar las sesiones con la base de datos de la FIA. A su vez se buscara la implementación a través de frameworks, en este caso django.
+Sobre la ejecución del [codigo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/tree/eea39e178cf00eeaf9b1fb1b724eb3394a820f75/main_H2), como ya se menciono en el README, se recomienda lo siguiente:
+1. Instalación de un panel que permita el levantamiento de Apache y MySQL. (En este caso utilizamos XAMPP)
+2. Mover al directorio .../xampp/htdocs la carpeta del [main](https://github.com/Blindas31/GRUPO5-2024-PROYINF/tree/eea39e178cf00eeaf9b1fb1b724eb3394a820f75/main_H2). 
+3. Ejecutar en el browser de su selección el archivo index.html
