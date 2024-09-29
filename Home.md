@@ -9,7 +9,7 @@ Los elementos trabajados son los siguientes:
 * ### Hito 2:
 1. [Historias de usuario.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Historias-de-usuario#segunda-entrega)
 2. [Diagramas de secuencia.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Diagramas-de-Secuencia#segunda-entrega) 
-3. [Diagramas de secuencia.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/tree/54108d62416f776f676316b685d2f60e35615861/main) 
+3. [Avances de codigo.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/tree/54108d62416f776f676316b685d2f60e35615861/main) 
 4. [Corrección hito 1.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Modificaciones-post-hito#correcciones-hito-1)
 
 * ### Otros:
