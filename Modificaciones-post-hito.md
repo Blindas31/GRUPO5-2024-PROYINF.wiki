@@ -6,4 +6,4 @@
 5. Se agregó la sección de Modificaciones post hito, en la WIKI, con el fin de comunicar las mejoras implementadas a lo largo de los hitos. 
 6. Se optimizo la disposición del README. 
 
-* ### Correcciones Hito 1:
+* ### Correcciones Hito 2:
