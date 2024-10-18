@@ -8,7 +8,7 @@ Sobre la ejecución del [codigo](https://github.com/Blindas31/GRUPO5-2024-PROYIN
 2. Mover al directorio .../xampp/htdocs la carpeta del [main](https://github.com/Blindas31/GRUPO5-2024-PROYINF/tree/eea39e178cf00eeaf9b1fb1b724eb3394a820f75/main_H2). 
 3. Ejecutar en el browser de su selección el archivo [index.html](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/eea39e178cf00eeaf9b1fb1b724eb3394a820f75/main_H2/index.html).
 
-* ### [Tercera entrega]()
+* ### [Tercera entrega](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/8085c7488925713b2e9fea1d55482a8dc97078c4/main_H3.zip)
 
 Se descarto el uso de la [HU de inicio de sesion](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364), por lo que pusimos el foco en la migración al framework django. En esta entrega se trabajo principalmente con la [HU de envio de requerimientos](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658), así como  [HU de consulta de requerimientos en proceso](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268). Respecto a la primera se envía de forma genérica, asumiendo inputs correctos. Sobre la segunda, se implemento de forma totalmente satisfactoria, poniendo por ahora a modo de prueba que se muestren todos los requerimientos registrados que aun no se empiezan a procesar. Respecto al modelo de datos(mencionar que ambas cuentan con ids autoincreméntales únicos) se hicieron las siguientes tablas:
 
@@ -25,7 +25,7 @@ Se descarto el uso de la [HU de inicio de sesion](https://github.com/Blindas31/G
    3. Requerimiento (*Int*): Llave foránea que relaciona el boletín con el requerimiento con el se solicito el mismo.
 
 En cuanto a la forma de uso:
-1. Abrir la terminal en la ubicación del archivo del proyecto.
+1. Abrir la terminal en la ubicación del [archivo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/8085c7488925713b2e9fea1d55482a8dc97078c4/main_H3.zip) del proyecto.
 2. Escribir "source venv/Scripts/activate", para MacOS y Linux, "venv/Scripts/activate".
 3. Escribir "python manage.py runserver" (en caso de que no funcioné escribir "python3 manage.py runserver").
 4. En la terminal se indicara la url de la página web normalmente "http://127.0.0.1:8000/".
