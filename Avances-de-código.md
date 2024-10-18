@@ -23,3 +23,5 @@ Se descarto el uso de la [HU de inicio de sesion](https://github.com/Blindas31/G
    3. Descripción (*String*): Descripción general del boletín. Podría incluir detalles del contexto de dicho boletín. 
    3. Archivo (*PDF*): Archivo del boletín en particular, se estableció de forma que solo acepte formato PDF.
    3. Requerimiento (*Int*): Llave foránea que relaciona el boletín con el requerimiento con el se solicito el mismo.
+
+En cuanto 
