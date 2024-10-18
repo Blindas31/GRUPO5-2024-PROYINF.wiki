@@ -24,4 +24,10 @@ Se descarto el uso de la [HU de inicio de sesion](https://github.com/Blindas31/G
    3. Archivo (*PDF*): Archivo del boletín en particular, se estableció de forma que solo acepte formato PDF.
    3. Requerimiento (*Int*): Llave foránea que relaciona el boletín con el requerimiento con el se solicito el mismo.
 
-En cuanto 
+En cuanto a la forma de uso:
+1. 
+
+El motor de bases de datos empleado por ahora es sqlite3, pero a futuro se desea migrar a postgresql. A su vez, para mejorar las dependencias se espera usar un contenedor durante las próximas entregas. Debido a lo mencionado, las versiones son:
+1. Python 3.12.5
+2. Django 5.1.2
+3. Sqlite3 3.45.3
