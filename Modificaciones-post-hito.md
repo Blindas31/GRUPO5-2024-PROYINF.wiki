@@ -7,3 +7,6 @@
 6. Se optimizo la disposición del README. 
 
 * ### Correcciones Hito 2:
+1. Se descarta la HU de inicio de sesión, para esto no se elimino del proyecto, si no que se agrego la etiqueta de 
+2.
+3.
