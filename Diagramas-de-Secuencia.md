@@ -1,7 +1,6 @@
-Se separan los diagramas según la entrega (Hito) en que se realizaron, a su vez se hace el vinculo para acceder a estas de forma directa. 
 
 **Se enumeran acá los vínculos a las historias de usuario a las que hacen referencia.**
-* ### Segunda entrega:
+
 1. [Paso de requerimientos.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658)
 
 ![Diagrama secuencia - HU 1](https://github.com/user-attachments/assets/15d5d354-3ae3-4f45-bbab-d4d85cd7f7c4)
