@@ -27,7 +27,8 @@ Se descarto el uso de la [HU de inicio de sesion](https://github.com/Blindas31/G
 En cuanto a la forma de uso:
 1. 
 
-El motor de bases de datos empleado por ahora es sqlite3, pero a futuro se desea migrar a postgresql. A su vez, para mejorar las dependencias se espera usar un contenedor durante las próximas entregas. Debido a lo mencionado, las versiones son:
-1. Python 3.12.5
-2. Django 5.1.2
-3. Sqlite3 3.45.3
+El motor de bases de datos empleado por ahora es sqlite3, pero a futuro se desea migrar a postgresql. A su vez, para mejorar las dependencias se espera usar un contenedor durante las próximas entregas. Debido a lo mencionado, las versiones son (Se probo en 2 ambientes de desarrollo distintos):
+1. Python 3.12.5 y 3.10.12
+2. Django 5.1.2 y 4.1.1
+
+Finalmente se adjunta el link al [VIDEO](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268) explicativo de la ejecución. 
