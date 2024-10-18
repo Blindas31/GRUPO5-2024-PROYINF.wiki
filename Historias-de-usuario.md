@@ -7,3 +7,4 @@ Se separan las historias de usuario según la entrega (Hito) en que se realizaro
 
 * ### Tercera entrega:
 1. [Consulta de requerimientos en proceso.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268)
+2. [Información sobre boletines](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/6#issue-2596231984)
