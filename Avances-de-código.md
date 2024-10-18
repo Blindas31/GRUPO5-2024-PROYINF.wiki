@@ -30,6 +30,8 @@ En cuanto a la forma de uso:
 3. Escribir "python manage.py runserver" (en caso de que no funcioné escribir "python3 manage.py runserver").
 4. En la terminal se indicara la url de la página web normalmente "http://127.0.0.1:8000/".
 
+(También es necesario tener virtualenv, en caso de no térnelo instalarlo escribiendo "pip install virtualenv")
+
 El motor de bases de datos empleado por ahora es sqlite3, pero a futuro se desea migrar a postgresql. A su vez, para mejorar las dependencias se espera usar un contenedor durante las próximas entregas. Debido a lo mencionado, las versiones son (Se probo en 2 ambientes de desarrollo distintos):
 1. Python 3.12.5 y 3.10.12
 2. Django 5.1.2 y 4.1.1
