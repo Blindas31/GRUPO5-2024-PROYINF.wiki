@@ -16,7 +16,10 @@ Se descarto el uso de la [HU de inicio de sesion](https://github.com/Blindas31/G
    1. Regiones (*String*): En esta columna se almacenaran las regiones donde se quiere aplicar el estudio realizado por el boletín.
    2. Objetivos (*String*): Se guardaran los objetivos con que se quiere confeccionar el boletín (por ejemplo: repoblación de la flora).
    3. Descripción (*String*): Almacena una descripción general que quiera incorporar el usuario, se espera que acá agregue información importante que ayude a la precisión del boletín.
-   4. Estado (*Entero*): Se divide según el estado del requerimiento, de la forma: Sí toma valor 1 quiere decir que el requerimiento se tomo y ya se genero el boletín correspondiente; si vale 0 el requerimiento no se ha tomado; si es -1 el requerimiento se tomo pero aun no se termina el proceso de creación del boletín. 
+   4. Estado (*Int*): Se divide según el estado del requerimiento, de la forma: Sí toma valor 1 quiere decir que el requerimiento se tomo y ya se genero el boletín correspondiente; si vale 0 el requerimiento no se ha tomado; si es -1 el requerimiento se tomo pero aun no se termina el proceso de creación del boletín. 
       
-1. Boletines:
-   1. Regiones (*String*): En esta columna se almacenaran las regiones donde se quiere aplicar el estudio realizado por el boletin.
+2. Boletines:
+   1. Titulo (*String*): Guarda el titulo del boletín.
+   3. Descripción (*String*): Descripción general del boletín. Podría incluir detalles del contexto de dicho boletín. 
+   3. Archivo (*PDF*): Archivo del boletín en particular, se estableció de forma que solo acepte formato PDF.
+   3. Requerimiento (*Int*): Llave foránea que relaciona el boletín con el requerimiento con el se solicito el mismo.
