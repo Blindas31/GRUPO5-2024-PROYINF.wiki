@@ -6,4 +6,4 @@ Se separan las historias de usuario según la entrega (Hito) en que se realizaro
 4. [Administración de contenido.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/4#issue-2546784083)
 
 * ### Tercera entrega:
-1.[Paso de requerimientos.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268)
+1. [Consulta de requerimientos en proceso.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268)
