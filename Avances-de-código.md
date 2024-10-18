@@ -26,7 +26,7 @@ Se descarto el uso de la [HU de inicio de sesion](https://github.com/Blindas31/G
 
 En cuanto a la forma de uso:
 1. Abrir la terminal en la ubicación del [archivo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/8085c7488925713b2e9fea1d55482a8dc97078c4/main_H3.zip) del proyecto.
-2. Escribir "source venv/Scripts/activate", para MacOS y Linux. "venv\Scripts\activate" para Windows.
+2. En caso de usar virtualenv escribir "source venv/Scripts/activate", para MacOS y Linux. "venv\Scripts\activate" para Windows.
 3. Escribir "python manage.py runserver" (en caso de que no funcioné escribir "python3 manage.py runserver").
 4. En la terminal se indicara la url de la página web normalmente "http://127.0.0.1:8000/".
 
