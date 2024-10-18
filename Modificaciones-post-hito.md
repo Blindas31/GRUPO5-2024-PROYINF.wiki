@@ -8,5 +8,5 @@
 
 * ### Correcciones Hito 2:
 1. Se descarta la [HU de inicio de sesión](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364), para esto no se eliminó del proyecto, si no que se cambio la etiqueta a "Desechada". Esto se hace con el fin de ir dejando una evidencia histórica del progreso.
-2.
+2. Se modifica la codificación, haciendo una migración a el framework "django". Para mas detalles de ejecucion
 3.
