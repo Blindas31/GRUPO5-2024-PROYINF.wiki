@@ -12,7 +12,7 @@ Sobre la ejecución del [codigo](https://github.com/Blindas31/GRUPO5-2024-PROYIN
 
 Se descarto el uso de la [HU de inicio de sesion](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364), por lo que pusimos el foco en la migración al framework django. En esta entrega se trabajo principalmente con la [HU de envio de requerimientos](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658), así como  [HU de consulta de requerimientos en proceso](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268). Respecto a la primera se envía de forma genérica, asumiendo inputs correctos. Sobre la segunda, se implemento de forma totalmente satisfactoria, poniendo por ahora a modo de prueba que se muestren todos los requerimientos registrados que aun no se empiezan a procesar. Respecto al modelo de datos(mencionar que ambas cuentan con ids autoincreméntales únicos) se hicieron las siguientes tablas:
 
-* Requerimientos:
+1. Requerimientos:
    1. Regiones (*String*): En esta columna se almacenaran las regiones donde se quiere aplicar el estudio realizado por el boletin.
 
 * Requerimientos:
