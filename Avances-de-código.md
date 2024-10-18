@@ -33,7 +33,9 @@ En cuanto a la forma de uso:
 (Se recomienda tener virtualenv, en caso de no térnelo instalarlo escribiendo "pip install virtualenv")
 
 Con el fin de testear las modificaciones en la base de datos se recomienda el uso de "http://127.0.0.1:8000/admin" con las siguientes credenciales:
+
        Usuario: FIA
+
        Clave: FIA123
 
 El motor de bases de datos empleado por ahora es sqlite3, pero a futuro se desea migrar a postgresql. A su vez, para mejorar las dependencias se espera usar un contenedor durante las próximas entregas. Debido a lo mencionado, las versiones son (Se probo en 2 ambientes de desarrollo distintos):
