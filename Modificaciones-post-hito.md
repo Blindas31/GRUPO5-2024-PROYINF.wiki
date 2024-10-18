@@ -4,7 +4,7 @@
 3. Se cambia el tipo de archivo de los diagramas para evitar problemas de visualización.
 4. Se agregó la sección de evidencia, en la WIKI, con el fin de comunicar imprevistos durante el desarrollo. 
 5. Se agregó la sección de Modificaciones post hito, en la WIKI, con el fin de comunicar las mejoras implementadas a lo largo de los hitos. 
-6. Se optimizo la disposición del README. 
+6. Se optimizo la disposición del [README.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/6195788a85725ae2da589a02621ece3d9782738a/README.md) 
 
 * ### Correcciones Hito 2:
 1. Se descarta la [HU de inicio de sesión](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364), para esto no se eliminó del proyecto, si no que se cambio la etiqueta a "Desechada". Esto se hace con el fin de ir dejando una evidencia histórica del progreso.
