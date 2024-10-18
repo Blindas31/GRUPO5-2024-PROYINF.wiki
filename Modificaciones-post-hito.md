@@ -7,6 +7,6 @@
 6. Se optimizo la disposición del README. 
 
 * ### Correcciones Hito 2:
-1. Se descarta la [HU de inicio de sesión](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364), para esto no se elimino del proyecto, si no que se cambio la etiqueta a "Desechada". Esto se hace con el fin de ir dejando una evidencia histórica del progreso.
+1. Se descarta la [HU de inicio de sesión](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364), para esto no se eliminó del proyecto, si no que se cambio la etiqueta a "Desechada". Esto se hace con el fin de ir dejando una evidencia histórica del progreso.
 2.
 3.
