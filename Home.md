@@ -14,7 +14,8 @@ Los elementos trabajados son los siguientes:
 
 * ### Hito 3:
 1. [Historias de usuario.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Historias-de-usuario#tercera-entrega)
-2. [Corrección hito 2.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Modificaciones-post-hito#correcciones-hito-2)
+2. [Avances de codigo.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Avances-de-c%C3%B3digo#tercera-entrega) 
+3. [Corrección hito 2.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Modificaciones-post-hito#correcciones-hito-2)
 
 * ### Otros:
 1. [Correcciones por hito.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Modificaciones-post-hito)
