@@ -9,7 +9,7 @@ A modo de aclaración, se considerara un controlador de requerimientos con el fi
 
 2. [Inicio de sesión usuario FIA.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364)
 
-![Diagrama secuencia - HU 2](https://github.com/user-attachments/assets/da59e3af-5a38-4f20-811c-70f0ce74ba7d)
+![Diagrama secuencia - HU 2](https://github.com/user-attachments/assets/c32da804-9c9e-4573-b0cb-b5f9be573d3a)
 
 Siendo la componente de gestión de usuario la encargada de interactuar con la base de datos de usuario de la FIA. De esta forma se aprovechan de usar las mismas credenciales de inicio de sesión que en su sistema interno. Este mediante métodos será capaz de determinar si los datos ingresados corresponden a los de algún usuario de la organización misma. 
 
