@@ -25,7 +25,10 @@ Se descarto el uso de la [HU de inicio de sesion](https://github.com/Blindas31/G
    3. Requerimiento (*Int*): Llave foránea que relaciona el boletín con el requerimiento con el se solicito el mismo.
 
 En cuanto a la forma de uso:
-1. 
+1. Abrir la terminal en la ubicación del archivo del proyecto.
+2. Escribir "source venv/Scripts/activate".
+3. Escribir "python manage.py runserver" (en caso de que no funcioné escribir "python3 manage.py runserver").
+4. En la terminal se indicara la url de la página web normalmente "http://127.0.0.1:8000/".
 
 El motor de bases de datos empleado por ahora es sqlite3, pero a futuro se desea migrar a postgresql. A su vez, para mejorar las dependencias se espera usar un contenedor durante las próximas entregas. Debido a lo mencionado, las versiones son (Se probo en 2 ambientes de desarrollo distintos):
 1. Python 3.12.5 y 3.10.12
