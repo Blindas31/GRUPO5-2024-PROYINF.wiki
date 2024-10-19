@@ -42,4 +42,4 @@ El motor de bases de datos empleado por ahora es sqlite3, pero a futuro se desea
 1. Python 3.12.5 y 3.10.12
 2. Django 5.1.2 y 4.1.1
 
-Finalmente se adjunta el link al [VIDEO](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268) explicativo de la ejecución. 
+Finalmente se adjunta el link al [VIDEO](https://www.youtube.com/watch?v=3LuIWevPskM) explicativo de la ejecución. 
