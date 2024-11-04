@@ -18,4 +18,4 @@
 
 ![Flujo pagina WEB FIA](https://github.com/user-attachments/assets/786f8585-2450-4976-928f-fc424d50cd01)
 
-3. y
+3. Se agregaron las dependencias en el README, indicando así los pasos previos a la ejecución del programa
