@@ -19,4 +19,4 @@
 ![Flujo pagina WEB FIA](https://github.com/user-attachments/assets/786f8585-2450-4976-928f-fc424d50cd01)
 
 3. Se agregaron las dependencias en el [README](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Avances-de-c%C3%B3digo#cuarta-entrega), indicando así los pasos previos a la ejecución del programa
-4. Se agrego un nuevo atributo a la tabla de Boletines, 
+4. Se agrego un nuevo atributo a la tabla de Boletines, "Es publico" el cual indica si dicho boletín es accesible o no para usuarios externos.
