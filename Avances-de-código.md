@@ -45,14 +45,8 @@ El motor de bases de datos empleado por ahora es sqlite3, pero a futuro se desea
 Finalmente se adjunta el link al [VIDEO](https://www.youtube.com/watch?v=3LuIWevPskM) explicativo de la ejecución. 
 
 * ### [Cuarta entrega](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/3c3124cebdefece527bc9ef0cda06b36b92293ed/main_H4.zip)
-Se descarto el uso de la [HU de inicio de sesion](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364), por lo que pusimos el foco en la migración al framework django. En esta entrega se trabajo principalmente con la [HU de envio de requerimientos](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658), así como  [HU de consulta de requerimientos en proceso](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268). Respecto a la primera se envía de forma genérica, asumiendo inputs correctos. Sobre la segunda, se implemento de forma totalmente satisfactoria, poniendo por ahora a modo de prueba que se muestren todos los requerimientos registrados que aun no se empiezan a procesar. Respecto al modelo de datos (ambas tablas cuentan con ids autoincreméntales únicos) se hicieron las siguientes tablas:
-
-1. Requerimientos:
-   1. Regiones (*String*): En esta columna se almacenaran las regiones donde se quiere aplicar el estudio realizado por el boletín.
-   2. Objetivos (*String*): Se guardaran los objetivos con que se quiere confeccionar el boletín (por ejemplo: repoblación de la flora).
-   3. Descripción (*String*): Almacena una descripción general que quiera incorporar el usuario, se espera que acá agregue información importante que ayude a la precisión del boletín.
-   4. Estado (*Int*): Se divide según el estado del requerimiento, de la forma: Sí toma valor 1 quiere decir que el requerimiento se tomo y ya se genero el boletín correspondiente; si vale 0 el requerimiento no se ha tomado; si es -1 el requerimiento se tomo pero aun no se termina el proceso de creación del boletín. 
-      
+Se implemento el inicio de sesión, a la vez que el orden de las paginas y bloqueos en caso de ser necesarios para llegar a la coherencia esperada con el mismo. Sobre las historias de usuario, se completaron [HU estado de requerimientos](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268) y [HU de subir y eliminar boletines](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/4#issue-2546784083), también se mejoro la experiencia usuaria mencionada en [HU usuario externo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/3#issue-2541333106).
+En cuanto al modelo de datos, con el fin de gestionar de forma mas sencilla el estado de los boletines se agrego un nuevo campo a su tabla, quedando así: 
 2. Boletines:
    1. Titulo (*String*): Guarda el titulo del boletín.
    2. Descripción (*String*): Descripción general del boletín. Podría incluir detalles del contexto de dicho boletín. 
@@ -66,7 +60,6 @@ En cuanto a la forma de uso:
 3. Escribir "python manage.py runserver" (en caso de que no funcioné escribir "python3 manage.py runserver").
 4. En la terminal se indicara la url de la página web normalmente "http://127.0.0.1:8000/".
 
-(Se recomienda tener virtualenv, en caso de no térnelo instalarlo escribiendo "pip install virtualenv")
 
 Con el fin de testear las modificaciones en la base de datos se recomienda el uso de "http://127.0.0.1:8000/admin" con las siguientes credenciales:
 
@@ -83,5 +76,7 @@ En caso de no tener las versiones correspondientes se recomienda el uso de los s
        pip install django==5.1.2
 
        winget install Python.Python.3 --version 3.12.5
+
+       pip install virtualenv
 
 AGREGAR VIDEO EXPLICATIVO
