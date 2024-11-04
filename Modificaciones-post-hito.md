@@ -12,3 +12,5 @@
 3. Se mejoraron los [diagramas de secuencia](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Diagramas-de-Secuencia), modificando los objetos referentes a las bases de datos. Llegando así a un diagrama más especifico, clasificando la base de datos en cuestión.
 4. Según los requerimientos del proyecto y como se han dado los hitos, se actualizaron las etiquetas de [historias de usuario](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues). Pasando a desarrollo la [HU de solicitud de boletin.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658)
 
+* ### Correcciones Hito 3:
+1. Se mejoraron los [diagramas de secuencia](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Diagramas-de-Secuencia), modificando los objetos referentes a las bases de datos. Llegando así a un diagrama más especifico, clasificando la base de datos en cuestión.
