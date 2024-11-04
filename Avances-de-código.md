@@ -58,6 +58,7 @@ Se descarto el uso de la [HU de inicio de sesion](https://github.com/Blindas31/G
    3. Descripción (*String*): Descripción general del boletín. Podría incluir detalles del contexto de dicho boletín. 
    3. Archivo (*PDF*): Archivo del boletín en particular, se estableció de forma que solo acepte formato PDF.
    3. Requerimiento (*Int*): Llave foránea que relaciona el boletín con el requerimiento con el se solicito el mismo.
+   
 
 En cuanto a la forma de uso:
 1. Abrir la terminal en la ubicación del [archivo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/8085c7488925713b2e9fea1d55482a8dc97078c4/main_H3.zip) del proyecto.
