@@ -76,3 +76,6 @@ Con el fin de testear las modificaciones en la base de datos se recomienda el us
 El motor de bases de datos empleado por ahora es sqlite3, pero a futuro se desea migrar a postgresql. A su vez, para mejorar las dependencias se espera usar un contenedor durante las próximas entregas. Debido a lo mencionado, las versiones son (Se probo en 2 ambientes de desarrollo distintos):
 1. Python 3.12.5 y 3.10.12
 2. Django 5.1.2 y 4.1.1
+
+
+AGREGAR VIDEO EXPLICATIVO
