@@ -45,3 +45,34 @@ El motor de bases de datos empleado por ahora es sqlite3, pero a futuro se desea
 Finalmente se adjunta el link al [VIDEO](https://www.youtube.com/watch?v=3LuIWevPskM) explicativo de la ejecución. 
 
 * ### [Cuarta entrega](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/3c3124cebdefece527bc9ef0cda06b36b92293ed/main_H4.zip)
+Se descarto el uso de la [HU de inicio de sesion](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364), por lo que pusimos el foco en la migración al framework django. En esta entrega se trabajo principalmente con la [HU de envio de requerimientos](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658), así como  [HU de consulta de requerimientos en proceso](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268). Respecto a la primera se envía de forma genérica, asumiendo inputs correctos. Sobre la segunda, se implemento de forma totalmente satisfactoria, poniendo por ahora a modo de prueba que se muestren todos los requerimientos registrados que aun no se empiezan a procesar. Respecto al modelo de datos (ambas tablas cuentan con ids autoincreméntales únicos) se hicieron las siguientes tablas:
+
+1. Requerimientos:
+   1. Regiones (*String*): En esta columna se almacenaran las regiones donde se quiere aplicar el estudio realizado por el boletín.
+   2. Objetivos (*String*): Se guardaran los objetivos con que se quiere confeccionar el boletín (por ejemplo: repoblación de la flora).
+   3. Descripción (*String*): Almacena una descripción general que quiera incorporar el usuario, se espera que acá agregue información importante que ayude a la precisión del boletín.
+   4. Estado (*Int*): Se divide según el estado del requerimiento, de la forma: Sí toma valor 1 quiere decir que el requerimiento se tomo y ya se genero el boletín correspondiente; si vale 0 el requerimiento no se ha tomado; si es -1 el requerimiento se tomo pero aun no se termina el proceso de creación del boletín. 
+      
+2. Boletines:
+   1. Titulo (*String*): Guarda el titulo del boletín.
+   3. Descripción (*String*): Descripción general del boletín. Podría incluir detalles del contexto de dicho boletín. 
+   3. Archivo (*PDF*): Archivo del boletín en particular, se estableció de forma que solo acepte formato PDF.
+   3. Requerimiento (*Int*): Llave foránea que relaciona el boletín con el requerimiento con el se solicito el mismo.
+
+En cuanto a la forma de uso:
+1. Abrir la terminal en la ubicación del [archivo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/8085c7488925713b2e9fea1d55482a8dc97078c4/main_H3.zip) del proyecto.
+2. En caso de usar virtualenv escribir "source venv/Scripts/activate", para MacOS y Linux. "venv\Scripts\activate" para Windows.
+3. Escribir "python manage.py runserver" (en caso de que no funcioné escribir "python3 manage.py runserver").
+4. En la terminal se indicara la url de la página web normalmente "http://127.0.0.1:8000/".
+
+(Se recomienda tener virtualenv, en caso de no térnelo instalarlo escribiendo "pip install virtualenv")
+
+Con el fin de testear las modificaciones en la base de datos se recomienda el uso de "http://127.0.0.1:8000/admin" con las siguientes credenciales:
+
+       Usuario: FIA
+
+       Clave: FIA123
+
+El motor de bases de datos empleado por ahora es sqlite3, pero a futuro se desea migrar a postgresql. A su vez, para mejorar las dependencias se espera usar un contenedor durante las próximas entregas. Debido a lo mencionado, las versiones son (Se probo en 2 ambientes de desarrollo distintos):
+1. Python 3.12.5 y 3.10.12
+2. Django 5.1.2 y 4.1.1
