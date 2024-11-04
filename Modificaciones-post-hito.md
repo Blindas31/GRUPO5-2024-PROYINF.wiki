@@ -14,3 +14,8 @@
 
 * ### Correcciones Hito 3:
 1. Se mejoraron los [diagramas de secuencia](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Diagramas-de-Secuencia), modificando los objetos referentes a las bases de datos. Llegando así a un diagrama más especifico, clasificando la base de datos en cuestión.
+2. Con el fin de ordenar el código y ser coherente con los inicios de sesión, se implemento el siguiente esquema. El cual se ira actualizando a lo largo de las entregas.
+
+![Flujo pagina WEB FIA](https://github.com/user-attachments/assets/786f8585-2450-4976-928f-fc424d50cd01)
+
+3. y
