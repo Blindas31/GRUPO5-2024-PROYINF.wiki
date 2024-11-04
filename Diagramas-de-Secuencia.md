@@ -3,7 +3,7 @@
 
 1. [Paso de requerimientos.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658)
 
-![Diagrama secuencia - HU 1](https://github.com/user-attachments/assets/801b1b83-ac6a-4252-9b2b-ae0a48fa8939)
+![Diagrama secuencia - HU 1](https://github.com/user-attachments/assets/82ba752a-c118-4c9c-b672-1ae5650fbf83)
 
 A modo de aclaración, se considerara un controlador de requerimientos con el fin de evitar problemas con los inputs. Verificando así los mismos, velando por que solo se registre información correcta en la base de datos(Información para futuros boletines). A futuro no se descarta que el controlador funcione como herramienta para formatear igualmente los inputs correctos.
 
