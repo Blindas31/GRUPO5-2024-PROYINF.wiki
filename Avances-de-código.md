@@ -77,6 +77,8 @@ En caso de no tener las versiones correspondientes se recomienda el uso de los s
 
        winget install Python.Python.3 --version 3.12.5
 
+       pip install requests
+
        pip install virtualenv
 
 AGREGAR VIDEO EXPLICATIVO
