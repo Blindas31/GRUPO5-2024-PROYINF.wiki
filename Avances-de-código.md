@@ -71,7 +71,7 @@ El motor de bases de datos empleado por ahora es sqlite3, pero a futuro se desea
 1. Python 3.12.5 y 3.10.12
 2. Django 5.1.2 y 4.1.1
 
-En caso de no tener las versiones correspondientes se recomienda el uso de los siguientes comandos para windows: 
+En caso de no tener las versiones correspondientes o las dependencias mencionadas con anterioridad se recomienda el uso de los siguientes comandos para windows: 
 
        pip install django==5.1.2
 
