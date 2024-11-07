@@ -7,3 +7,5 @@ Explicación de módulos:
 
   1. Webhooks:
   2. OpenAI(ChatGPT):
+  3. Json:
+  4. Http:
