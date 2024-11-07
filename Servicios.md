@@ -15,11 +15,11 @@ Explicación de módulos:
     }
 
   2. **OpenAI(ChatGPT):** La presente data se combina con el prompt y se envía a la API de chatGPT, la cual retorna un json en formato texto plano de la siguiente forma:
-  {
-  "Regiones-nuevo": Regiones ingresadas según un formato de fácil lectura,
-  "Objetivo-nuevo": Objetivo en un formato mas ordenado para ingresar a la BD,
-  "Descripcion": Descripción en un formato mas ordenado para ingresar a la BD
-  }
+    {
+    "Regiones-nuevo": Regiones ingresadas según un formato de fácil lectura,
+    "Objetivo-nuevo": Objetivo en un formato mas ordenado para ingresar a la BD,
+    "Descripcion": Descripción en un formato mas ordenado para ingresar a la BD
+    }
 Lo que se espera en este paso
   3. **Json:**
   4. **Http:**
