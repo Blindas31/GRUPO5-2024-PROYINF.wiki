@@ -5,13 +5,13 @@ En este caso se empleo la API de ChatGPT (gpt-4o-mini), la cual a partir de un p
 ![image](https://github.com/user-attachments/assets/ccbf7c63-6cf8-4e1a-a793-f6e1fd92897b)
 Explicación de módulos:
 
-  1. Webhooks:
-{
-"Regiones": Regiones ingresadas,
-"Objetivo": Objetivo ingresado,
-"Descripcion": Descripción ingresada,
-"Url": Url donde se volverá a enviar la data a través de un método POST
-}
-  2. OpenAI(ChatGPT):
+  1. Webhooks: Recibe a través de una API la siguiente data(recogida previamente en el back):
+  {
+  "Regiones": Regiones ingresadas,
+  "Objetivo": Objetivo ingresado,
+  "Descripcion": Descripción ingresada,
+  "Url": Url donde se volverá a enviar la data a través de un método POST
+  }
+  2. OpenAI(ChatGPT): La presente data se combina con el prompt y se envía a la API de chatGPT, la cual
   3. Json:
   4. Http:
