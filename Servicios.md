@@ -7,12 +7,12 @@ Explicación de módulos:
 
   1. **Webhooks:** Recibe a través de una API la siguiente data(recogida previamente en el back):
 
-  {
-  "Regiones": Regiones ingresadas,
-  "Objetivo": Objetivo ingresado,
-  "Descripcion": Descripción ingresada,
-  "Url": Url donde se volverá a enviar la data a través de un método POST
-  }
+    {
+    "Regiones": Regiones ingresadas,
+    "Objetivo": Objetivo ingresado,
+    "Descripcion": Descripción ingresada,
+    "Url": Url donde se volverá a enviar la data a través de un método POST
+    }
 
   2. **OpenAI(ChatGPT):** La presente data se combina con el prompt y se envía a la API de chatGPT, la cual retorna un json en formato texto plano de la siguiente forma:
   {
