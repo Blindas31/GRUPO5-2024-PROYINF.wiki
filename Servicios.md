@@ -5,5 +5,5 @@ En este caso se empleo la API de ChatGPT (gpt-4o-mini), la cual a partir de un p
 ![image](https://github.com/user-attachments/assets/ccbf7c63-6cf8-4e1a-a793-f6e1fd92897b)
 Explicación de módulos:
 
-    1. Webhooks:
-    2. OpenAI(ChatGPT):
+  1. Webhooks:
+  2. OpenAI(ChatGPT):
