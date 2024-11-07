@@ -23,5 +23,7 @@ Explicación de módulos:
     }
 
 Lo que se espera en este paso es que si el usuario paso ciudades en especifico o zonas en formato numerado, pasarlas al formato por nombre y si es mas de una se separen por "-". En caso de la descripción y objetivos si se encuentran desordenados(Por ejemplo el objetivo esta mal puesto pero se menciona en la descripción este paso lo ordena y lo pone en su sitio priorizando el orden de la base de datos). En caso de que falte información o sea errada(Por ejemplo se pone una ciudad de otro país) se pondrá un flag indicado con un 0, lo que permitirá evitar la posterior inserción en la base de datos y notificarle la usuario de la FIA que vuelva a formular el requerimiento, mencionándole la componente errónea.
+
   3. **Json:** Recibirá el json en formato texto plano que retorna el paso anterior para convertirlo en un json "real", para posteriormente enviar dicha información al back.
+
   4. **Http:** Envía el json a la URL enviada inicialmente a partir de un método POST, lo cual permitirá recibir en el back los datos en el formato esperado.
