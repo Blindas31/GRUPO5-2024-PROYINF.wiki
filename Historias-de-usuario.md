@@ -10,4 +10,4 @@ Se separan las historias de usuario según la entrega (Hito) en que se realizaro
 2. [Información sobre boletines.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/6#issue-2596231984)
 
 * ### Cuarta entrega:
-1. 
+1. [Modificación o eliminación de requerimientos](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539)
