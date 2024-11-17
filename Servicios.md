@@ -30,10 +30,10 @@ Lo que se espera en este paso es que si el usuario paso ciudades en especifico o
 
 * ### Internos:
 1. **Servicio de requerimientos:** Microservicio al cual se le asignan todas las tareas relacionadas al manejo requerimientos.
-   1. Ingreso de requerimientos: En la [historia de usuario](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658) de ingreso de requerimientos se realizara una interacción de tipo "CREATE" por lo que la información para el ingreso de dichos datos será enviada a través del método "POST".
-   2. Modificación de requerimientos: En la [historia de usuario](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539) de modificación de valores de requerimientos se realizara una interacción de tipo "UPDATE" ------.
-   3. Eliminación de requerimientos: En la [historia de usuario](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539) de eliminación de requerimientos se realizara una interacción de tipo "DELETE" ------.
-   4. Consulta de requerimientos: En la [historia de usuario](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268) de consulta de requerimientos según su estado se realizara una interacción de tipo "READ" ------.
+   1. Ingreso de requerimientos: En la [historia de usuario](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658) de ingreso de requerimientos se realizara una interacción de tipo "CREATE", por lo que la información para el ingreso de dichos datos será enviada a través del método "POST".
+   2. Modificación de requerimientos: En la [historia de usuario](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539) de modificación de valores de requerimientos se realizara una interacción de tipo "UPDATE", por lo que la información para la modificación de dicho requerimiento será enviada a través del método "PUT".
+   3. Eliminación de requerimientos: En la [historia de usuario](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539) de eliminación de requerimientos se realizara una interacción de tipo "DELETE", por lo que la información para realizar la eliminación de dicho requerimiento será enviada a través del método "DELETE". <-REVISAAAAAAR
+   4. Consulta de requerimientos: En la [historia de usuario](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268) de consulta de requerimientos según su estado se realizara una interacción de tipo "READ", por lo que la información para mostrar los requerimientos será enviada a través del método "GET".
 2. **Servicio de boletines:** Microservicio al cual se le asignan todas las tareas relacionadas al manejo de boletines.
    1. Ingreso de boletines:
    2. Modificación de boletines:
