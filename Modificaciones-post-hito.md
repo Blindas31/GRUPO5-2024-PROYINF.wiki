@@ -23,4 +23,4 @@
 4. Mencionar que debido al uso de django se emplearon las mismas instrucciones de ejecución, respecto a la entrega anterior. Cambiando los detalles mencionados con anterioridad.  
 
 * ### Correcciones Hito 4:
-1. Se agregaron las explicaciones de microservicios pertenecientes al sistema. Separando así el sistema de requerimientos, boletines y usuarios. 
+1. Se agregaron las explicaciones de [microservicios](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Servicios#internos) pertenecientes al sistema. Separando así el sistema de requerimientos, boletines y usuarios. 
