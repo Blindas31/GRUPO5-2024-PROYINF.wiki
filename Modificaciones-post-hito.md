@@ -23,4 +23,4 @@
 4. Mencionar que debido al uso de django se emplearon las mismas instrucciones de ejecución, respecto a la entrega anterior. Cambiando los detalles mencionados con anterioridad.  
 
 * ### Correcciones Hito 4:
-...
+1. Se agregaron las explicaciones de microservicios pertenecientes al sistema. Separando así el sistema de requerimientos, boletines y usuarios. 
