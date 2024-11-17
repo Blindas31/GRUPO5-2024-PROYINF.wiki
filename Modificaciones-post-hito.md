@@ -21,3 +21,6 @@
 3. Se agregaron las dependencias en el [README](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Avances-de-c%C3%B3digo#cuarta-entrega), indicando así los pasos previos a la ejecución del programa
 4. Se agrego un nuevo atributo a la tabla de Boletines, "Es publico" el cual indica si dicho boletín es accesible o no para usuarios externos.
 4. Mencionar que debido al uso de django se emplearon las mismas instrucciones de ejecución, respecto a la entrega anterior. Cambiando los detalles mencionados con anterioridad.  
+
+* ### Correcciones Hito 4:
+...
