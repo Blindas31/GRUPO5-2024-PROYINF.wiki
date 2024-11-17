@@ -13,4 +13,4 @@ Se separan las historias de usuario según la entrega (Hito) en que se realizaro
 1. [Modificación o eliminación de requerimientos](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539)
 
 * ### Quinta entrega:
-1. [Modificación o eliminación de requerimientos](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539)
+1. [Modificación de configuraciones del sistema](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501)
