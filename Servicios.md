@@ -29,12 +29,12 @@ Lo que se espera en este paso es que si el usuario paso ciudades en especifico o
   4. **Http:** Envía el json a la URL enviada inicialmente a partir de un método POST, lo cual permitirá recibir en el back los datos en el formato esperado.
 
 * ### Internos:
-1. **Servicio de requerimientos:** Microservicio al cual se le asignan todas las tareas relacionadas al manejo requerimientos
-   1. Ingreso de requerimientos:
-   2. Modificación de requerimientos:
-   3. Eliminación de requerimientos:
-   4. Consulta de requerimientos:
-2. **Servicio de boletines:** Microservicio al cual se le asignan todas las tareas relacionadas al manejo de boletines
+1. **Servicio de requerimientos:** Microservicio al cual se le asignan todas las tareas relacionadas al manejo requerimientos.
+   1. Ingreso de requerimientos: En la [historia de usuario](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658) de ingreso de requerimientos se realizara una interacción de tipo "CREATE" por lo que la información para el ingreso de dichos datos será enviada a través del método "POST".
+   2. Modificación de requerimientos: En la [historia de usuario](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539) de modificación de valores de requerimientos se realizara una interacción de tipo "UPDATE" ------.
+   3. Eliminación de requerimientos: En la [historia de usuario](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539) de eliminación de requerimientos se realizara una interacción de tipo "DELETE" ------.
+   4. Consulta de requerimientos: En la [historia de usuario](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268) de consulta de requerimientos según su estado se realizara una interacción de tipo "READ" ------.
+2. **Servicio de boletines:** Microservicio al cual se le asignan todas las tareas relacionadas al manejo de boletines.
    1. Ingreso de boletines:
    2. Modificación de boletines:
    3. Eliminación de boletines:
