@@ -35,4 +35,7 @@ Lo que se espera en este paso es que si el usuario paso ciudades en especifico o
    3. Eliminación de requerimientos:
    4. Consulta de requerimientos:
 2. **Servicio de boletines:**
-   1. **Servicio de boletines:**
+   1. Ingreso de boletines:
+   2. Modificación de boletines:
+   3. Eliminación de boletines:
+   4. Consulta de boletines:
