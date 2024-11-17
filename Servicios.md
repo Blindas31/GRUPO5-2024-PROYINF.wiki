@@ -29,5 +29,10 @@ Lo que se espera en este paso es que si el usuario paso ciudades en especifico o
   4. **Http:** Envía el json a la URL enviada inicialmente a partir de un método POST, lo cual permitirá recibir en el back los datos en el formato esperado.
 
 * ### Internos:
-  1. **Servicio de requerimientos:**
-  2. **Servicio de boletines:**
+1. **Servicio de requerimientos:**
+  1. **Ingreso de requerimientos:**
+  2. **Modificación de requerimientos:**
+  3. **Eliminación de requerimientos:**
+  4. **Consulta de requerimientos:**
+2. **Servicio de boletines:**
+  1. **Servicio de boletines:**
