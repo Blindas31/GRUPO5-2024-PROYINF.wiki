@@ -1,4 +1,5 @@
-Para esta entrega se priorizo el formato a la hora de guardar los requerimientos en la base de datos. Para esto se empleo la plataforma [Make](https://www.make.com/en), la cual permitió manejar el flujo de datos y uso de mas de una API.
+* ### Externos:
+Se priorizo el formato a la hora de guardar los requerimientos en la base de datos. Para esto se empleo la plataforma [Make](https://www.make.com/en), la cual permitió manejar el flujo de datos y uso de mas de una API.
 En este caso se empleo la API de ChatGPT (gpt-4o-mini), la cual a partir de un prompt predeterminado y los datos que se buscan ingresar en la base de datos buscara crear un json en texto plano el cual posteriormente se formateara dentro del flujo, para posteriormente ser enviados al Back con el formato correspondiente. 
 ![image](https://github.com/user-attachments/assets/ccbf7c63-6cf8-4e1a-a793-f6e1fd92897b)
 La [versión previa](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/03d55c7f29d68cda34cee6d5a5f5cc90445e075b/ManejoAPI-H4.json) de la misma se subió a modo de registro de avance histórico (se puede revisar importando el archivo a la plataforma mencionada).
@@ -26,3 +27,5 @@ Lo que se espera en este paso es que si el usuario paso ciudades en especifico o
   3. **Json:** Recibirá el json en formato texto plano que retorna el paso anterior para convertirlo en un json "real", para posteriormente enviar dicha información al back.
 
   4. **Http:** Envía el json a la URL enviada inicialmente a partir de un método POST, lo cual permitirá recibir en el back los datos en el formato esperado.
+
+* ### Internos:
