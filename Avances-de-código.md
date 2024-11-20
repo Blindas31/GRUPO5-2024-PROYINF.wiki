@@ -83,7 +83,13 @@ En caso de no tener las versiones correspondientes o las dependencias mencionada
 
 
 * ### [Quinta entrega]()
-Súper usuario
+Súper usuario:
+
+       Usuario: FIA
+
+       Clave: FIA123
+
+Súper tipo staff
 
        Usuario: Test
 
