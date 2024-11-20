@@ -89,7 +89,7 @@ Súper usuario:
 
        Clave: FIA123
 
-Súper tipo staff
+Usuario tipo staff
 
        Usuario: Test
 
