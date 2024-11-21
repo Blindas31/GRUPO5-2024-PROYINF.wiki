@@ -13,5 +13,20 @@ De forma centralizada, a lo largo del proyecto se manejaron las siguientes histo
 Considerando lo expuesto con anterioridad se ve que se completó el **57%** de las funcionalidades deseadas. 
 Cualitativamente, el sistema es capaz de realizar las siguientes funcionalidades:
 1. Requerimientos: El sistema es capaz de ingresarlos a la base de datos, visualizarlos, así como también modificarlos y eliminarlos. De forma final se dejo lista la comunicación del sistema con la comunicación de la API, faltando por implementar el funcionamiento final de la misma(por lo mismo si la api esta activa los ingresos y modificaciones de requerimientos generan un error). Todas las operaciones relacionadas a los requerimientos están reservadas para usuarios pertenecientes a la FIA.
+
 2. Boletines: El sistema es capaz de ingresarlos a la base de datos, visualizarlos y también modificarlos. En el caso de la visualización se permite al usuario externo visualizarlo en una pestaña nueva o también descargarlo desde esta misma pantalla. En cuanto a las otras funcionalidades mencionadas se restringe su acceso a los usuarios de la FIA. Permitiéndoles así, subir un boletín el cual será asociado a un requerimiento o modificar su estado, permitiendo que algunos sean de carácter publico o no. 
+
 3. Usuarios: En cuanto a este aspecto se empezó a emplear un nivel de jerarquización para controlar los accesos de cada usuario. Permitiendo así
+
+
+Tomando en cuenta lo mencionado, se trazo la siguiente matriz.
+| HU  | Requisitos | Funcionalidad | Objetivos | Importancia  | Estado |
+| ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
+| [1](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658)  | Requisito | Funcionalidad| Objetivos | Importancia | `En proceso`  |
+| [2](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364)  | Requisito | Funcionalidad| Objetivos | Importancia | `Desechada`  |
+| [3](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/3#issue-2541333106)  | Requisito | Funcionalidad| Objetivos | Importancia | `En proceso`  |
+| [4](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/4#issue-2546784083)  | Requisito | Funcionalidad| Objetivos | Importancia | `Completada`  |
+| [5](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268)  | Requisito | Funcionalidad| Objetivos | Importancia | `Completada`  |
+| [6](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/6#issue-2596231984)  | Requisito | Funcionalidad| Objetivos | Importancia | `No iniciada`  |
+| [7](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539)  | Requisito | Funcionalidad| Objetivos | Importancia | `Completada`  |
+| [8](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501)  | Requisito | Funcionalidad| Objetivos | Importancia | `Completada`  |
