@@ -27,6 +27,6 @@ Tomando en cuenta lo mencionado, se trazo la siguiente matriz.
 | [3](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/3#issue-2541333106)  | Requisito | Funcionalidad| Objetivos | Media | `En proceso`  |
 | [4](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/4#issue-2546784083)  | Requisito | Funcionalidad| Objetivos | Alta | `Completada`  |
 | [5](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268)  | Requisito | Funcionalidad| Objetivos | Baja | `Completada`  |
-| [6](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/6#issue-2596231984)  | Requisito | Funcionalidad| Objetivos | Importancia | `No iniciada`  |
-| [7](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539)  | Requisito | Funcionalidad| Objetivos | Importancia | `Completada`  |
-| [8](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501)  | Requisito | Funcionalidad| Objetivos | Importancia | `Completada`  |
+| [6](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/6#issue-2596231984)  | Requisito | Funcionalidad| Objetivos | Baja | `No iniciada`  |
+| [7](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539)  | Requisito | Funcionalidad| Objetivos | Media | `Completada`  |
+| [8](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501)  | Requisito | Funcionalidad| Objetivos | Media | `Completada`  |
