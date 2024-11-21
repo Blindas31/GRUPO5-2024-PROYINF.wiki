@@ -107,6 +107,7 @@ Con el fin de testear se generaron los siguientes usuarios:
 
 * Usuario sin permisos
 
-       Usuario: Test
+       Usuario: Prueba
 
-       Clave: Prueba123
+       Clave: Clave123
+
