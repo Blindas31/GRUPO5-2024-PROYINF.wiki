@@ -92,19 +92,20 @@ Se adopto la siguiente jerarquía de usuarios
 | Usuario sin permisos  | Lo mismo que usuario externo más ver y enviar requerimientos |
 | Usuario externo  | Únicamente ver boletines públicos  |
 
-Súper usuario:
-
-'''
-FIA
-FIA123
-'''
-
+Con el fin de testear se generaron los siguientes usuarios:
+* Súper usuario:
 
        Usuario: FIA
 
        Clave: FIA123
 
-Usuario tipo staff
+* Usuario tipo staff
+
+       Usuario: Test
+
+       Clave: Prueba123
+
+* Usuario sin permisos
 
        Usuario: Test
 
