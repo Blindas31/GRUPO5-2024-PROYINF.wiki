@@ -22,11 +22,11 @@ Cualitativamente, el sistema es capaz de realizar las siguientes funcionalidades
 Tomando en cuenta lo mencionado, se trazo la siguiente matriz.
 | HU  | Requisitos | Funcionalidad | Objetivos | Importancia  | Estado |
 | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
-| [1](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658)  | Requisito | Funcionalidad| Objetivos | Importancia | `En proceso`  |
-| [2](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364)  | Requisito | Funcionalidad| Objetivos | Importancia | `Desechada`  |
-| [3](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/3#issue-2541333106)  | Requisito | Funcionalidad| Objetivos | Importancia | `En proceso`  |
-| [4](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/4#issue-2546784083)  | Requisito | Funcionalidad| Objetivos | Importancia | `Completada`  |
-| [5](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268)  | Requisito | Funcionalidad| Objetivos | Importancia | `Completada`  |
+| [1](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658)  | Requisito | Funcionalidad| Objetivos | Alta | `En proceso`  |
+| [2](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364)  | Requisito | Funcionalidad| Objetivos | Alta | `Desechada`  |
+| [3](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/3#issue-2541333106)  | Requisito | Funcionalidad| Objetivos | Media | `En proceso`  |
+| [4](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/4#issue-2546784083)  | Requisito | Funcionalidad| Objetivos | Alta | `Completada`  |
+| [5](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268)  | Requisito | Funcionalidad| Objetivos | Baja | `Completada`  |
 | [6](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/6#issue-2596231984)  | Requisito | Funcionalidad| Objetivos | Importancia | `No iniciada`  |
 | [7](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539)  | Requisito | Funcionalidad| Objetivos | Importancia | `Completada`  |
 | [8](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501)  | Requisito | Funcionalidad| Objetivos | Importancia | `Completada`  |
