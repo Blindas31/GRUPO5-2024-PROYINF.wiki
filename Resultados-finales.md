@@ -12,11 +12,11 @@ De forma centralizada, a lo largo del proyecto se manejaron las siguientes histo
 
 Considerando lo expuesto con anterioridad se ve que se completó el **57%** de las funcionalidades deseadas. 
 Cualitativamente, el sistema es capaz de realizar las siguientes funcionalidades:
-1. Requerimientos: El sistema es capaz de ingresarlos a la base de datos, visualizarlos, así como también modificarlos y eliminarlos. De forma final se dejo lista la comunicación del sistema con la comunicación de la API, faltando por implementar el funcionamiento final de la misma(por lo mismo si la api esta activa los ingresos y modificaciones de requerimientos generan un error). Todas las operaciones relacionadas a los requerimientos están reservadas para usuarios pertenecientes a la FIA.
+**1. Requerimientos:** El sistema es capaz de ingresarlos a la base de datos, visualizarlos, así como también modificarlos y eliminarlos. De forma final se dejo lista la comunicación del sistema con la comunicación de la API, faltando por implementar el funcionamiento final de la misma(por lo mismo si la api esta activa los ingresos y modificaciones de requerimientos generan un error). Todas las operaciones relacionadas a los requerimientos están reservadas para usuarios pertenecientes a la FIA.
 
-2. Boletines: El sistema es capaz de ingresarlos a la base de datos, visualizarlos y también modificarlos. En el caso de la visualización se permite al usuario externo visualizarlo en una pestaña nueva o también descargarlo desde esta misma pantalla. En cuanto a las otras funcionalidades mencionadas se restringe su acceso a los usuarios de la FIA. Permitiéndoles así, subir un boletín el cual será asociado a un requerimiento o modificar su estado, permitiendo que algunos sean de carácter publico o no. 
+**2. Boletines:** El sistema es capaz de ingresarlos a la base de datos, visualizarlos y también modificarlos. En el caso de la visualización se permite al usuario externo visualizarlo en una pestaña nueva o también descargarlo desde esta misma pantalla. En cuanto a las otras funcionalidades mencionadas se restringe su acceso a los usuarios de la FIA. Permitiéndoles así, subir un boletín el cual será asociado a un requerimiento o modificar su estado, permitiendo que algunos sean de carácter publico o no. 
 
-3. Usuarios: En cuanto a este aspecto se empezó a emplear un nivel de jerarquización para controlar los accesos de cada usuario. Permitiendo así
+**3. Usuarios:** En cuanto a este aspecto se empezó a emplear un nivel de jerarquización para controlar los accesos de cada usuario. Permitiendo así
 
 
 Tomando en cuenta lo mencionado, se trazo la siguiente matriz.
