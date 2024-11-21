@@ -93,6 +93,7 @@ Se adopto la siguiente jerarquía de usuarios
 | Usuario externo  | Únicamente ver boletines públicos  |
 
 Súper usuario:
+
 '''
 FIA
 FIA123
