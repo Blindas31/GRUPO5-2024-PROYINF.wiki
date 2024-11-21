@@ -25,6 +25,7 @@
 * ### Correcciones Hito 4:
 1. Se agregaron las explicaciones de [microservicios](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Servicios#internos) pertenecientes al sistema. Separando así el sistema de requerimientos, boletines y usuarios. 
 2. Se empezó a realizar una jerarquía de usuarios, teniendo distintas permisos respecto a lo que se puede hacer en el sistema. Quedando de la siguiente forma:
+
 | Tipo de usuario  | Funciones disponibles |
 | ------------- | ------------- |
 | Super usuario  | Lo mismo que Staff pero permite cambiar configuraciones  |
