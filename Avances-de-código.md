@@ -99,21 +99,5 @@ Con el fin de testear se generaron los siguientes usuarios:
 | Staff | Test | Prueba123 |
 | Sin permisos | Prueba | Clave123 |
 
-* Súper usuario:
 
-       Usuario: FIA
-
-       Clave: FIA123
-
-* Usuario tipo staff
-
-       Usuario: Test
-
-       Clave: Prueba123
-
-* Usuario sin permisos
-
-       Usuario: Prueba
-
-       Clave: Clave123
 
