@@ -83,6 +83,15 @@ En caso de no tener las versiones correspondientes o las dependencias mencionada
 
 
 * ### [Quinta entrega]()
+Se adopto la siguiente jerarquía de usuarios
+
+| Tipo de usuario  | Funciones disponibles |
+| ------------- | ------------- |
+| Super usuario  | Lo mismo que Staff pero permite cambiar configuraciones  |
+| Staff  | Lo mismo que usuario sin permisos más modificación de requerimientos, administración de boletines y subir boletines  |
+| Usuario sin permisos  | Lo mismo que usuario externo más ver y enviar requerimientos |
+| Usuario externo  | Únicamente ver boletines públicos  |
+
 Súper usuario:
 
        Usuario: FIA
