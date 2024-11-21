@@ -24,4 +24,12 @@
 
 * ### Correcciones Hito 4:
 1. Se agregaron las explicaciones de [microservicios](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Servicios#internos) pertenecientes al sistema. Separando así el sistema de requerimientos, boletines y usuarios. 
-2. Mencionar que debido al uso de django se emplearon las mismas instrucciones de ejecución, respecto a la entrega anterior. Cambiando los detalles mencionados con anterioridad.
+2. Se empezó a realizar una jerarquía de usuarios, teniendo distintas permisos respecto a lo que se puede hacer en el sistema. Quedando de la siguiente forma:
+| Tipo de usuario  | Funciones disponibles |
+| ------------- | ------------- |
+| Super usuario  | Lo mismo que Staff pero permite cambiar configuraciones  |
+| Staff  | Lo mismo que usuario sin permisos más modificación de requerimientos, administración de boletines y subir boletines  |
+| Usuario sin permisos  | Lo mismo que usuario externo más ver y enviar requerimientos |
+| Usuario externo  | Únicamente ver boletines públicos  |
+
+3. Mencionar que debido al uso de django se emplearon las mismas instrucciones de ejecución, respecto a la entrega anterior. Cambiando los detalles mencionados con anterioridad.
