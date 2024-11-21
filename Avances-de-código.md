@@ -93,6 +93,12 @@ Se adopto la siguiente jerarquía de usuarios
 | Usuario externo  | Únicamente ver boletines públicos  |
 
 Con el fin de testear se generaron los siguientes usuarios:
+| Tipo de usuario  | Usuario |Clave |
+| ------------- | ------------- |------------- |
+| Súper usuario | FIA | FIA123 |
+| Staff | Test | Prueba123 |
+| Sin permisos | Prueba | Clave123 |
+
 * Súper usuario:
 
        Usuario: FIA
