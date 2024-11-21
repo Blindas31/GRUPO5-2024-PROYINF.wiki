@@ -30,3 +30,5 @@ Tomando en cuenta lo mencionado, se trazo la siguiente matriz.
 | [6](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/6#issue-2596231984) | Requisito | Funcionalidad| Objetivos | Baja | `No iniciada`  |
 | [7](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539) | Requisito | Funcionalidad| Objetivos | Media | `Completada`  |
 | [8](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501) | Requisito | Funcionalidad| Objetivos | Media | `Completada`  |
+
+Separando por prioridad se pudo llegar a lo siguiente. Se implementó el **50%** de las funcionalidades de alta prioridad, el **66%** de las de prioridad media y el **50%** de las funcionalidades de menor importancia. 
