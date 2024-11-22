@@ -45,3 +45,7 @@ Como se menciono al inicio del proyecto el [objetivo](https://github.com/Blindas
 | El boletín generado cumple con los estándares de calidad deseados | `No logrado` |
 | Se reducen los costos de generación por boletín | `No logrado` |
 | Se hacen accesibles los boletines al publico general | `Logrado` |
+
+Se puede ver que se cumplió un **20%** de los criterios de éxito propuestos inicialmente. 
+
+A partir del grado de cumplimiento de las historias de usuario y criterios de éxito, se puede ver que respecto a su nivel de prioridad el proyecto no tuvo el resultado esperado. Si se analiza de fondo el nivel de desarrollo actual, se puede ver que llego al punto en el que ya se encuentra listo para empezar a implementar las funcionalidades de IA y generación del boletín final. Considerando que se termino con todo lo que involucra la gestión y administración de datos, creemos como grupo que si se hubiera pactado un tiempo mayor (creemos de un semestre más) se hubiera llegado a un nivel de producto satisfactorio respecto a los criterios propuestos.
