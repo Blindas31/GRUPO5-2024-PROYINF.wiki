@@ -20,16 +20,16 @@ Cualitativamente, el sistema es capaz de realizar las siguientes funcionalidades
 **3. Usuarios:** En cuanto a este aspecto se empezó a emplear un nivel de jerarquización para controlar los accesos de cada usuario. Permitiendo así
 
 
-Tomando en cuenta lo mencionado, se trazo la siguiente matriz.
+Tomando en cuenta lo mencionado, se llego a la siguiente matriz de trazabilidad.
 | HU  | Requisitos | Funcionalidad | Objetivos | Importancia  | Estado |
 | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
-| [1](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658) | Requisito | Funcionalidad| Objetivos | Alta | `En proceso`  |
-| [2](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364) | Requisito | Funcionalidad| Objetivos | Alta | `Desechada`  |
-| [3](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/3#issue-2541333106) | Requisito | Funcionalidad| Objetivos | Media | `En proceso`  |
+| [1](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/1#issue-2541314658) | Solicitar un boletín acorde a los requerimientos que el usuario de la FIA ingrese | Registrar el requerimiento y procesarlo | Obtener un boletín según los requerimientos | Alta | `En proceso`  |
+| [2](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/2#issue-2541316364) | Iniciar sesión con las credenciales de la FIA | Recibir las credenciales y procesarlas | Iniciar sesión con las credenciales y tener los permisos correspondientes  | Alta | `Desechada`  |
+| [3](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/3#issue-2541333106) | Buscar como usuario externo boletines según determinados filtros temáticos | Buscar los boletines acordes a lo ingresado | Mostrarle al usuario los boletines pertinentes a la búsqueda | Media | `En proceso`  |
 | [4](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/4#issue-2546784083) | Requisito | Funcionalidad| Objetivos | Alta | `Completada`  |
 | [5](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268) | Requisito | Funcionalidad| Objetivos | Baja | `Completada`  |
 | [6](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/6#issue-2596231984) | Requisito | Funcionalidad| Objetivos | Baja | `No iniciada`  |
 | [7](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539) | Requisito | Funcionalidad| Objetivos | Media | `Completada`  |
 | [8](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501) | Requisito | Funcionalidad| Objetivos | Media | `Completada`  |
 
-Separando por prioridad se pudo llegar a lo siguiente. Se implementó el **50%** de las funcionalidades de alta prioridad, el **66%** de las de prioridad media y el **50%** de las funcionalidades de menor importancia. 
+Llegando así, separando por prioridad, a que se implementó el **50%** de las funcionalidades de alta prioridad, el **66%** de las de prioridad media y el **50%** de las funcionalidades de menor importancia. 
