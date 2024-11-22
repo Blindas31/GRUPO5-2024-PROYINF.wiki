@@ -6,7 +6,7 @@ De forma centralizada, a lo largo del proyecto se manejaron las siguientes histo
 | 3 | [Navegación usuario externo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/3#issue-2541333106)  | `En proceso`  |
 | 4 | [Subir o eliminar boletines](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/4#issue-2546784083)  | `Completada`  |
 | 5 | [Consulta de requerimientos](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268)  | `Completada`  |
-| 6 | [Información de interacción por boletín](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/6#issue-2596231984)  | `No iniciada`  |
+| 6 | [Información de interacción por boletín](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/6#issue-2596231984)  | `Completada`  |
 | 7 | [Modificación o eliminación de requerimientos](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539)  | `Completada`  |
 | 8 | [Modificación configuraciones del sistema](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501)  | `Completada`  |
 
@@ -30,12 +30,12 @@ Tomando en cuenta lo mencionado, se llego a la siguiente matriz de trazabilidad.
 | [3](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/3#issue-2541333106) | Buscar como usuario externo boletines según determinados filtros temáticos | Buscar los boletines acordes a lo ingresado | Mostrarle al usuario los boletines pertinentes a la búsqueda | Media | `En proceso`  |
 | [4](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/4#issue-2546784083) | El usuario de la FIA tiene que ser capaz de subir al sistema boletines, así como también ocultarlos o no del publico | Ingresar boletines y modificar su estado | Almacenar y exponer boletines en el sistema | Alta | `Completada`  |
 | [5](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268) | Monitorear los requerimientos ingresados | Consultar los requerimientos y separarlos según nivel de procesamiento | Mostrarle al usuario de la FIA el estado de los requerimientos | Baja | `Completada`  |
-| [6](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/6#issue-2596231984) | Saber cuantas personas acceden por boletín | Por cada interacción con el boletín ir incrementando dicho indicador | Ser capaz de presentarle al usuario de la FIA las estadísticas de cada boletín | Baja | `No iniciada`  |
+| [6](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/6#issue-2596231984) | Saber cuantas personas acceden por boletín | Por cada interacción con el boletín ir incrementando dicho indicador | Ser capaz de presentarle al usuario de la FIA las estadísticas de cada boletín | Baja | `Completada` |
 | [7](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539) | Modificar los atributos de los requerimientos | Actualizar los datos del requerimiento según lo pedido o eliminarlo en caso de requerirse | Mostrar los nuevos valores del requisito antes de procesarse | Media | `Completada`  |
 | [8](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501) | Como usuario administrador modificare ciertas configuraciones del sistema | Recibir los nuevos parámetros y modificarlos según corresponda en cada configuración | Las configuraciones establecidas hacen efecto en el funcionamiento del sistema | Media | `Completada`  |
 
 _Llegando así, separando por prioridad, a que se implementó el **50%** de las funcionalidades de alta prioridad, el **66%** de las de prioridad media y el **50%** de las funcionalidades de menor importancia._ 
-
+CAMBIAR LOS PORCENTAJES DE TODOS POR CAMBIAR LA DE DATOS DE BOLETINES
 
 Como se menciono al inicio del proyecto el [objetivo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito#objetivo) principal del proyecto consistía en la generación automatizada de boletines a partir de requerimientos dados. En cuanto a lo mencionado se pudo lograr la primera fase de esta automatización, tanto la interfaz con recolección de requerimientos (así también como se trabajo parcialmente la revisión para adecuar a los formatos esperados), así como también la gestión del contenido que es parte del sistema. A modo de cuantificar lo logrado se rescataron los siguientes [criterios](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito#criterios-de-%C3%A9xito):
 
