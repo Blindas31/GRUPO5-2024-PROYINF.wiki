@@ -10,7 +10,7 @@ De forma centralizada, a lo largo del proyecto se manejaron las siguientes histo
 | 7 | [Modificación o eliminación de requerimientos](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539)  | `Completada`  |
 | 8 | [Modificación configuraciones del sistema](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501)  | `Completada`  |
 
-Considerando lo expuesto con anterioridad se ve que se completó el **57%** de las funcionalidades deseadas. 
+_Considerando lo expuesto con anterioridad se ve que se completó el **57%** de las funcionalidades deseadas._ 
 Cualitativamente, el sistema es capaz de realizar las siguientes funcionalidades:
 
 **1. Requerimientos:** El sistema es capaz de ingresarlos a la base de datos, visualizarlos, así como también modificarlos y eliminarlos. De forma final se dejo lista la comunicación del sistema con la comunicación de la API, faltando por implementar el funcionamiento final de la misma (por lo mismo si la api esta activa los ingresos y modificaciones de requerimientos generan un error). Todas las operaciones relacionadas a los requerimientos están reservadas para usuarios pertenecientes a la FIA.
@@ -33,7 +33,7 @@ Tomando en cuenta lo mencionado, se llego a la siguiente matriz de trazabilidad.
 | [7](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539) | Modificar los atributos de los requerimientos | Actualizar los datos del requerimiento según lo pedido o eliminarlo en caso de requerirse | Mostrar los nuevos valores del requisito antes de procesarse | Media | `Completada`  |
 | [8](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501) | Como usuario administrador modificare ciertas configuraciones del sistema | Recibir los nuevos parámetros y modificarlos según corresponda en cada configuración | Las configuraciones establecidas hacen efecto en el funcionamiento del sistema | Media | `Completada`  |
 
-Llegando así, separando por prioridad, a que se implementó el **50%** de las funcionalidades de alta prioridad, el **66%** de las de prioridad media y el **50%** de las funcionalidades de menor importancia. 
+_Llegando así, separando por prioridad, a que se implementó el **50%** de las funcionalidades de alta prioridad, el **66%** de las de prioridad media y el **50%** de las funcionalidades de menor importancia._ 
 
 
 Como se menciono al inicio del proyecto el [objetivo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito#objetivo) principal del proyecto consistía en la generación automatizada de boletines a partir de requerimientos dados. En cuanto a lo mencionado se pudo lograr la primera fase de esta automatización, tanto la interfaz con recolección de requerimientos (así también como se trabajo parcialmente la revisión para adecuar a los formatos esperados), así como también la gestión del contenido que es parte del sistema. A modo de cuantificar lo logrado se rescataron los siguientes [criterios](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito#criterios-de-%C3%A9xito):
@@ -46,6 +46,6 @@ Como se menciono al inicio del proyecto el [objetivo](https://github.com/Blindas
 | Se reducen los costos de generación por boletín | `No logrado` |
 | Se hacen accesibles los boletines al publico general | `Logrado` |
 
-Se puede ver que se cumplió un **20%** de los criterios de éxito propuestos inicialmente. 
+_Se puede ver que se cumplió un **20%** de los criterios de éxito propuestos inicialmente._
 
 A partir del grado de cumplimiento de las historias de usuario y criterios de éxito, se puede ver que respecto a su nivel de prioridad el proyecto no tuvo el resultado esperado. Si se analiza de fondo el nivel de desarrollo actual, se puede ver que llego al punto en el que ya se encuentra listo para empezar a implementar las funcionalidades de IA y generación del boletín final. Considerando que se termino con todo lo que involucra la gestión y administración de datos, creemos como grupo que si se hubiera pactado un tiempo mayor (creemos de un semestre más) se hubiera llegado a un nivel de producto satisfactorio respecto a los criterios propuestos.
