@@ -34,3 +34,14 @@ Tomando en cuenta lo mencionado, se llego a la siguiente matriz de trazabilidad.
 | [8](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501) | Como usuario administrador modificare ciertas configuraciones del sistema | Recibir los nuevos parámetros y modificarlos según corresponda en cada configuración | Las configuraciones establecidas hacen efecto en el funcionamiento del sistema | Media | `Completada`  |
 
 Llegando así, separando por prioridad, a que se implementó el **50%** de las funcionalidades de alta prioridad, el **66%** de las de prioridad media y el **50%** de las funcionalidades de menor importancia. 
+
+
+Como se menciono al inicio del proyecto el [objetivo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito#objetivo) principal del proyecto consistía en la generación automatizada de boletines a partir de requerimientos dados. En cuanto a lo mencionado se pudo lograr la primera fase de esta automatización, tanto la interfaz con recolección de requerimientos (así también como se trabajo parcialmente la revisión para adecuar a los formatos esperados), así como también la gestión del contenido que es parte del sistema. A modo de cuantificar lo logrado se rescataron los siguientes [criterios](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito#criterios-de-%C3%A9xito):
+
+| Criterio  | Estado |
+| ------------- | ------------- |
+| Disminuir el tiempo de generación de boletines (generar en menos de 3 meses) | `No logrado` |
+| Generar el boletín acorde a las temáticas del requerimiento | `No logrado` |
+| El boletín generado cumple con los estándares de calidad deseados | `No logrado` |
+| Se reducen los costos de generación por boletín | `No logrado` |
+| Se hacen accesibles los boletines al publico general | `Logrado` |
