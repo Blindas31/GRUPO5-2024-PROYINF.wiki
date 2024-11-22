@@ -11,6 +11,7 @@ De forma centralizada, a lo largo del proyecto se manejaron las siguientes histo
 | 8 | [Modificación configuraciones del sistema](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501)  | `Completada`  |
 
 _Considerando lo expuesto con anterioridad se ve que se completó el **57%** de las funcionalidades deseadas._ 
+
 Cualitativamente, el sistema es capaz de realizar las siguientes funcionalidades:
 
 **1. Requerimientos:** El sistema es capaz de ingresarlos a la base de datos, visualizarlos, así como también modificarlos y eliminarlos. De forma final se dejo lista la comunicación del sistema con la comunicación de la API, faltando por implementar el funcionamiento final de la misma (por lo mismo si la api esta activa los ingresos y modificaciones de requerimientos generan un error). Todas las operaciones relacionadas a los requerimientos están reservadas para usuarios pertenecientes a la FIA.
