@@ -20,14 +20,15 @@ Los elementos trabajados son los siguientes:
 * ### Hito 4:
 1. [Historias de usuario.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Historias-de-usuario#cuarta-entrega)
 2. [Avances de codigo.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Avances-de-c%C3%B3digo#cuarta-entrega)
-3. [Servicios.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Servicios) 
+3. [Servicios externos.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Servicios#externos) 
 4. [Corrección hito 3.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Modificaciones-post-hito#correcciones-hito-3)
 
 * ### Hito 5:
 1. [Historias de usuario.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Historias-de-usuario#quinta-entrega)
 2. [Avances de codigo.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Avances-de-c%C3%B3digo#quinta-entrega)
-3. [Resultados Finales.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Resultados-finales) 
-4. [Corrección hito 4.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Modificaciones-post-hito#correcciones-hito-4)
+3. [Servicios internos.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Servicios#internos) 
+4. [Resultados Finales.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Resultados-finales) 
+5. [Corrección hito 4.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Modificaciones-post-hito#correcciones-hito-4)
 
 * ### Otros:
 1. [Correcciones por hito.](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Modificaciones-post-hito)
