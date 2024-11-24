@@ -47,7 +47,7 @@ Finalmente se adjunta el link al [VIDEO](https://www.youtube.com/watch?v=3LuIWev
 * ### [Cuarta entrega](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/3c3124cebdefece527bc9ef0cda06b36b92293ed/main_H4.zip)
 Se implemento el inicio de sesión, a la vez que el orden de las paginas y bloqueos en caso de ser necesarios para llegar a la coherencia esperada con el mismo. Sobre las historias de usuario, se completaron [HU estado de requerimientos](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/5#issue-2596179268) y [HU de subir y eliminar boletines](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/4#issue-2546784083), también se mejoro la experiencia usuaria mencionada en [HU usuario externo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/3#issue-2541333106).
 En cuanto al modelo de datos, con el fin de gestionar de forma mas sencilla el estado de los boletines se agrego un nuevo campo a su tabla, quedando así: 
-2. Boletines:
+1. Boletines:
    1. Titulo (*String*): Guarda el titulo del boletín.
    2. Descripción (*String*): Descripción general del boletín. Podría incluir detalles del contexto de dicho boletín. 
    3. Archivo (*PDF*): Archivo del boletín en particular, se estableció de forma que solo acepte formato PDF.
@@ -83,7 +83,19 @@ En caso de no tener las versiones correspondientes o las dependencias mencionada
 
 
 * ### [Quinta entrega]()
-Se adopto la siguiente jerarquía de usuarios
+AGREGAR LINK A ARCHIVO Y EL VIDEO
+En esta entrega se desarrollo la [HU de información sobre boletines](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/6#issue-2596231984), así como también la de [la modificación de configuraciones del sistema](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501). En cuanto a la primera mencionada, a nivel de base de datos se agregaron los siguientes atributos para lograr llevar una trazabilidad de los mismos:
+1. Boletines:
+   1. Titulo (*String*): Guarda el titulo del boletín.
+   2. Descripción (*String*): Descripción general del boletín. Podría incluir detalles del contexto de dicho boletín. 
+   3. Archivo (*PDF*): Archivo del boletín en particular, se estableció de forma que solo acepte formato PDF.
+   4. Requerimiento (*Int*): Llave foránea que relaciona el boletín con el requerimiento con el se solicito el mismo.
+   5. Es publico (*Booleano*): Indica si el boletín es publico o no. en caso de ser verdad el boletín se muestra a los usuarios externos en el caso contrario, no.
+   6. Descargas (*Int*): Contador de descargas del archivo, inicializado en 0 e incremental a medida que se va interactuando con el mismo. 
+   7. Vistas (*Int*): Contador de visualizaciones del archivo, inicializado en 0 e incremental a medida que se va interactuando con el mismo.
+
+A partir de estos atributos se logro generar la vista que permite acceder a dichos valores, llegando así a mas información valiosa para los usuarios de la FIA. 
+En lo que respecta a la segunda historia de usuario mencionada se pudo empezar a implementar los controles de acceso, quedando así la siguiente tabla:
 
 | Tipo de usuario  | Funciones disponibles |
 | ------------- | ------------- |
@@ -91,6 +103,9 @@ Se adopto la siguiente jerarquía de usuarios
 | Staff  | Lo mismo que usuario sin permisos más modificación de requerimientos, administración de boletines y subir boletines  |
 | Usuario sin permisos  | Lo mismo que usuario externo más ver y enviar requerimientos |
 | Usuario externo  | Únicamente ver boletines públicos  |
+
+En el contexto del proyecto se asocia Staff a los permisos que tendría la bibliotecaria, mientras que el super usuario seria mas bien el superior de las mismas. 
+Se estimo que el super usuario sea capaz de asignar los roles plasmados en la tabla, permitiendo restringir o liberar accesos a usuarios registrados. 
 
 Con el fin de testear se generaron los siguientes usuarios:
 | Tipo de usuario  | Usuario |Clave |
