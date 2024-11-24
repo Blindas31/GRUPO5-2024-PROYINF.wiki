@@ -33,4 +33,5 @@
 | Usuario sin permisos  | Lo mismo que usuario externo más ver y enviar requerimientos |
 | Usuario externo  | Únicamente ver boletines públicos  |
 
-3. Mencionar que debido al uso de django se emplearon las mismas instrucciones de ejecución, respecto a la entrega anterior. Cambiando los detalles mencionados con anterioridad.
+3. Se agregaron contadores tanto de visualizaciones, como de descargas para cada boletín, a nivel de base de datos. Los cuales se detallan con mayor profundidad en la [sección correspondiente](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Avances-de-c%C3%B3digo#quinta-entrega).
+4. Mencionar que debido al uso de django se emplearon las mismas instrucciones de ejecución, respecto a la entrega anterior. Cambiando los detalles mencionados con anterioridad.
