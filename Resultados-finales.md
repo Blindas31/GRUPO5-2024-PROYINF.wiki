@@ -1,3 +1,5 @@
+## Análisis cuantitativo del desarrollo
+
 De forma centralizada, a lo largo del proyecto se manejaron las siguientes historias de usuario. 
 | | Historia de usuario  | Estado |
 | -------------| ------------- | ------------- |
@@ -50,4 +52,8 @@ Como se menciono al inicio del proyecto el [objetivo](https://github.com/Blindas
 
 _Se puede ver que se cumplió un **20%** de los criterios de éxito propuestos inicialmente._
 
-A partir del grado de cumplimiento de las historias de usuario y criterios de éxito, se puede ver que respecto a su nivel de prioridad el proyecto no tuvo el resultado esperado. Si se analiza de fondo el nivel de desarrollo actual, se puede ver que llego al punto en el que ya se encuentra listo para empezar a implementar las funcionalidades de IA y generación del boletín final. Considerando que se termino con todo lo que involucra la gestión y administración de datos, creemos como grupo que si se hubiera pactado un tiempo mayor (creemos de un semestre más) se hubiera llegado a un nivel de producto satisfactorio respecto a los criterios propuestos.
+Una vez expuesto el progreso a nivel cuantitativo, podemos plantearnos la siguiente pregunta.
+## ¿Fue un éxito el proyecto?
+
+A partir del grado de cumplimiento de las historias de usuario (**64%**) y criterios de éxito (**20%**), se puede ver que respecto a su nivel de prioridad el proyecto no tuvo el resultado esperado. Si se analiza de fondo el nivel de desarrollo actual, se puede ver que llego al punto en el que ya se encuentra listo para empezar a implementar las funcionalidades de IA y generación del boletín final. Considerando que se termino con todo lo que involucra la gestión y administración de datos, creemos como grupo que si se hubiera pactado un tiempo mayor (creemos de un semestre más) se hubiera llegado a un nivel de producto satisfactorio respecto a los criterios propuestos.
+He de mencionar que la diferencia tan grande del grado de cumplimiento de funcionalidades y criterios de éxito, se debe en gran medida a que los criterios de éxito propuestos estaban dados a partir de las funcionalidades que no se alcanzaron a concretar. Lo anterior se traduce en poca satisfacción del producto.
