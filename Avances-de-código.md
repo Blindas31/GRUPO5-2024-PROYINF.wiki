@@ -116,7 +116,7 @@ Con el fin de testear se generaron los siguientes usuarios:
 | Sin permisos | Prueba | Clave123 |
 
 De la misma forma que la entrega pasada, la forma de uso:
-1. Abrir la terminal en la ubicación del [archivo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/3c3124cebdefece527bc9ef0cda06b36b92293ed/main_H4.zip) del proyecto.
+1. Abrir la terminal en la ubicación del [archivo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/blob/4cb6da0db054cca9682cea2eec5cb52c78bd9bfb/main_H5.zip) del proyecto.
 2. En caso de usar virtualenv escribir "source venv/Scripts/activate", para MacOS y Linux. "venv\Scripts\activate" para Windows.
 3. Escribir "python manage.py runserver" (en caso de que no funcioné escribir "python3 manage.py runserver").
 4. En la terminal se indicara la url de la página web normalmente "http://127.0.0.1:8000/".
