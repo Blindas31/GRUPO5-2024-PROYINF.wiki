@@ -11,7 +11,7 @@ De forma centralizada, a lo largo del proyecto se manejaron las siguientes histo
 | 7 | [Modificación o eliminación de requerimientos](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/7#issue-2644516539)  | `Completada`  |
 | 8 | [Modificación configuraciones del sistema](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501)  | `Completada`  |
 
-_Considerando lo expuesto con anterioridad se ve que se completó el **57%** de las funcionalidades deseadas._ 
+_Considerando lo expuesto con anterioridad se ve que se completó el **71%** de las funcionalidades deseadas._ 
 
 Cualitativamente, el sistema es capaz de realizar las siguientes funcionalidades:
 
