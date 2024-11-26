@@ -84,6 +84,7 @@ En caso de no tener las versiones correspondientes o las dependencias mencionada
 
 * ### [Quinta entrega]()
 AGREGAR LINK A ARCHIVO Y EL VIDEO
+
 En esta entrega se desarrollo la [HU de información sobre boletines](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/6#issue-2596231984), así como también la de [la modificación de configuraciones del sistema](https://github.com/Blindas31/GRUPO5-2024-PROYINF/issues/8#issue-2666188501). En cuanto a la primera mencionada, a nivel de base de datos se agregaron los siguientes atributos para lograr llevar una trazabilidad de los mismos:
 1. Boletines:
    1. Titulo (*String*): Guarda el titulo del boletín.
