@@ -37,6 +37,8 @@ Tomando en cuenta lo mencionado, se llego a la siguiente matriz de trazabilidad.
 
 _Llegando así, separando por prioridad, a que se implementó el **50%** de las funcionalidades de alta prioridad, el **66%** de las de prioridad media y el **100%** de las funcionalidades de menor importancia._ 
 
+Para llegar a una estimación mas correcta se ponderaron las tareas según importancia (de forma que prioridad alta pesa 3, media 2 y baja 1). De esta forma se llego a un logro del **64%** de las funcionalidades propuestas.
+
 Como se menciono al inicio del proyecto el [objetivo](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito#objetivo) principal del proyecto consistía en la generación automatizada de boletines a partir de requerimientos dados. En cuanto a lo mencionado se pudo lograr la primera fase de esta automatización, tanto la interfaz con recolección de requerimientos (así también como se trabajo parcialmente la revisión para adecuar a los formatos esperados), así como también la gestión del contenido que es parte del sistema. A modo de cuantificar lo logrado se rescataron los siguientes [criterios](https://github.com/Blindas31/GRUPO5-2024-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito#criterios-de-%C3%A9xito):
 
 | Criterio  | Estado |
