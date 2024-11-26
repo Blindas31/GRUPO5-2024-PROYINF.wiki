@@ -1,4 +1,3 @@
-CAMBIAR LOS PORCENTAJES DE TODOS POR CAMBIAR LA DE DATOS DE BOLETINES Y ESTADOS EN CASO QUE CORRESPONDA
 De forma centralizada, a lo largo del proyecto se manejaron las siguientes historias de usuario. 
 | | Historia de usuario  | Estado |
 | -------------| ------------- | ------------- |
