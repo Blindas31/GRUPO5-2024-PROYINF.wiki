@@ -141,5 +141,5 @@ En caso de no tener las versiones correspondientes o las dependencias mencionada
 
        pip install virtualenv
 
-
+Finalmente se adjunta el link al [VIDEO](https://www.youtube.com/watch?v=-I_lWWvNqMk) explicativo de la ejecución. 
 
